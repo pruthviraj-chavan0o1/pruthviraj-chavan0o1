@@ -1,4 +1,3 @@
-
 # Hi there 👋, I'm Pruthviraj Chavan
 
 <h3 align="center">A Passionate Java Full Stack Developer | Software Engineer Enthusiast</h3>
@@ -15,7 +14,7 @@
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="60%" valign="middle">
 
 <h3>👨‍💻 About Me</h3>
 
@@ -29,7 +28,18 @@
 <li>🇮🇳 From India</li>
 </ul>
 
-<h3>🛠️ Skills & Technologies</h3>
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img src="./images/Golden-Eyed%20Wolf%20in%20a%20Sleek%20Suit.png" width="280" alt="Golden-eyed wolf in a suit"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2>🛠️ Skills & Technologies</h2>
 
 <p>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -43,21 +53,11 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-<h3>🎯 Career Goal</h3>
+<h2>🎯 Career Goal</h2>
 
 <p>
 To become a skilled Java Full Stack Developer and build useful real-world applications.
 </p>
-
-</td>
-
-<td width="38%" align="center" valign="middle">
-
-<img src="./images/profile.jpg" width="280" alt="Pruthviraj Chavan" />
-
-</td>
-</tr>
-</table>
 
 ---
 
